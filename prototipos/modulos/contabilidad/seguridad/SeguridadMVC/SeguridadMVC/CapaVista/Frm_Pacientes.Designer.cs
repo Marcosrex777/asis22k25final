@@ -41,7 +41,7 @@ namespace Capa_Vista_SeguridadConta
             this.navegador1.Name = "navegador1";
             this.navegador1.SAlias = null;
             this.navegador1.SEtiquetas = null;
-            this.navegador1.Size = new System.Drawing.Size(1273, 601);
+            this.navegador1.Size = new System.Drawing.Size(1429, 601);
             this.navegador1.SNombreTabla = null;
             this.navegador1.TabIndex = 0;
             this.navegador1.Load += new System.EventHandler(this.navegador1_Load);
@@ -50,7 +50,7 @@ namespace Capa_Vista_SeguridadConta
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1217, 450);
+            this.ClientSize = new System.Drawing.Size(1370, 450);
             this.Controls.Add(this.navegador1);
             this.Name = "Frm_Pacientes";
             this.Text = "Frm_Pacientes";
